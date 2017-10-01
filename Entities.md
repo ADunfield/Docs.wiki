@@ -1,0 +1,4 @@
+Person
+Organization
+Persona
+Area
